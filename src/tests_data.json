@@ -1,0 +1,1054 @@
+{
+  "tests": [
+    {
+      "id": "en_beginner",
+      "language": "Anglais",
+      "level": "Débutant",
+      "description": "A1 - Débutant",
+      "passingScore": 70,
+      "nextLevel": "en_intermediate",
+      "questions": [
+        {
+          "id": 1,
+          "question": "____'s your name? Thomas",
+          "options": ["How", "Who", "What", "Where"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "This is Lucy and her brother, Dan. ____ my friends.",
+          "options": ["We're", "I'm", "You're", "They're"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "____? I'm from Italy.",
+          "options": ["Where are you from?", "Where you are from?", "Where from you are?", "From where you are?"],
+          "correct": 0
+        },
+        {
+          "id": 4,
+          "question": "I'm from Milan. ____ is in Italy.",
+          "options": ["They", "It", "He", "She"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Excuse me, how ____ your last name? R-I-L-E-Y",
+          "options": ["spell", "you spell", "do you spell", "spell you"],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "Oh, ____ are my keys!",
+          "options": ["This", "These", "That", "It"],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "I'd like ____ omelette, please.",
+          "options": ["a", "¾", "an", "two"],
+          "correct": 2
+        },
+        {
+          "id": 8,
+          "question": "And here is your ____",
+          "options": ["desk", "desks.", "a desk", "an desk"],
+          "correct": 0
+        },
+        {
+          "id": 9,
+          "question": "My name's Pete and this is Sylvia. ____ doctors from France",
+          "options": ["I'm", "We're", "She's", "They're"],
+          "correct": 3
+        },
+        {
+          "id": 10,
+          "question": "Sorry, ____ Paul. My name's Eric.",
+          "options": ["I isn't", "I is not", "I aren't", "I'm not"],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": "en_intermediate",
+      "language": "Anglais",
+      "level": "Intermédiaire",
+      "description": "B1 - Intermédiaire",
+      "passingScore": 70,
+      "nextLevel": "en_advanced",
+      "questions": [
+        {
+          "id": 1,
+          "question": "________ at school yesterday.",
+          "options": ["Was you", "Were you", "Did you", "Is you"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Is your family large? ________",
+          "options": ["Yes, it is.", "Yes, they are.", "No, it not.", "No, they isn't."],
+          "correct": 0
+        },
+        {
+          "id": 3,
+          "question": "What ____ he want?",
+          "options": ["does", "do", "have", "was"],
+          "correct": 0
+        },
+        {
+          "id": 4,
+          "question": "____ do you have dinner?",
+          "options": ["When time", "What time", "What kind of", "What for"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "He ____ to go home.",
+          "options": ["want", "did", "didn't want", "didn't wanted"],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "Where ____ to school?",
+          "options": ["did you go", "went you", "did you went", "did go"],
+          "correct": 0
+        },
+        {
+          "id": 7,
+          "question": "Latin ____ compulsory in Irish schools.",
+          "options": ["used to be", "would be", "has", "has been"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "The boy ____ cake when his mother came into the room.",
+          "options": ["was eat", "eats", "was eating", "has eating"],
+          "correct": 2
+        },
+        {
+          "id": 9,
+          "question": "There ____ milk for my breakfast.",
+          "options": ["isn't some", "isn't any", "any", "—"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "____ people from Poland went to Scotland in the 20th century.",
+          "options": ["Many of", "Many", "Some of", "—"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "en_advanced",
+      "language": "Anglais",
+      "level": "Avancé",
+      "description": "C1 - Avancé",
+      "passingScore": 70,
+      "nextLevel": null,
+      "questions": [
+        {
+          "id": 1,
+          "question": "She ____ obsessed with rock climbing at a young age.",
+          "options": ["becomes", "became", "has become", "would become"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "He's not a stamp collector, ___?",
+          "options": ["was he", "wasn't he", "is he", "isn't he"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "How long ____ you had this car?",
+          "options": ["did", "do", "have", "were"],
+          "correct": 0
+        },
+        {
+          "id": 4,
+          "question": "____ anyone get hurt?",
+          "options": ["did", "were", "have", "had"],
+          "correct": 0
+        },
+        {
+          "id": 5,
+          "question": "He ____ about birds. It drives me mad!",
+          "options": ["forever talk", "is forever talking", "will forever be talking", "has forever been talking"],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "She keeps ____ her things all around the place which is so annoying.",
+          "options": ["to leave", "leaves", "leave", "leaving"],
+          "correct": 3
+        },
+        {
+          "id": 7,
+          "question": "He ____ me to the first game when I was only 6.",
+          "options": ["used to take", "would take", "took", "has taken"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "At first I ____ starting work so early but this has changed.",
+          "options": ["didn't use to", "wouldn't", "didn't have to", "wasn't used to"],
+          "correct": 0
+        },
+        {
+          "id": 9,
+          "question": "My new PC, ____ I bought last week, has already broken down.",
+          "options": ["that", "which", "whose", "—"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "I'd like to see the photos ____ you took on holiday.",
+          "options": ["who", "whose", "where", "—"],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": "es_beginner",
+      "language": "Espagnol",
+      "level": "Débutant",
+      "description": "A1/A2 - Débutant",
+      "passingScore": 70,
+      "nextLevel": "es_intermediate",
+      "questions": [
+        {
+          "id": 1,
+          "question": "¿De dónde .... ustedes? De Brasil.",
+          "options": ["sois", "eres", "están", "son"],
+          "correct": 3
+        },
+        {
+          "id": 2,
+          "question": "A. ¿..........................? B. Soy administrativo.",
+          "options": ["¿A qué te dedicas?", "¿Qué es Rafael?", "¿Qué hace aquí?", "¿Qué eres?"],
+          "correct": 0
+        },
+        {
+          "id": 3,
+          "question": "A. Esta ciudad es ...... agradable.",
+          "options": ["mucha", "mucho", "muy", "la"],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "A. Perdona, ¿tienes hora? B. Sí, ................. y cuarto",
+          "options": ["Sí, son las una...", "Sí, es la una ...", "Sí, a la una ...", "No, es la una…"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "A. ¿Hay una farmacia por aquí cerca? B. Sí, hay una ..... esta calle.",
+          "options": ["en el final de", "en la derecha de", "a la izquierda", "al final de"],
+          "correct": 3
+        },
+        {
+          "id": 6,
+          "question": "A. ¿A qué hora .... levantas los domingos? B. Normalmente, los domingos.... levanto a las nueve o las diez.",
+          "options": ["te/me", "se /le", "le/me", "te / se"],
+          "correct": 0
+        },
+        {
+          "id": 7,
+          "question": "A. Buenos días, ¿puedo probarme estos pantalones vaqueros? B.Sí, claro, ¿qué .... usa?",
+          "options": ["número", "altura", "medida", "talla"],
+          "correct": 3
+        },
+        {
+          "id": 8,
+          "question": "A. ¿Puedo cerrar la ventana?, tengo frío. B. ...............",
+          "options": ["Sí, claro, ciérrala", "No puede", "No, cierra", "La cierras, claro"],
+          "correct": 0
+        },
+        {
+          "id": 9,
+          "question": "A. ¿A qué hora abren los bancos en tu ciudad?",
+          "options": ["Las ocho en punto.", "En las ocho", "A la octava", "A las ocho"],
+          "correct": 3
+        },
+        {
+          "id": 10,
+          "question": "A. Yo ..... de casa todos los días a las siete .... la mañana",
+          "options": ["sale... de", "salgo ... por", "sale... por", "salgo .... de"],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": "es_intermediate",
+      "language": "Espagnol",
+      "level": "Intermédiaire",
+      "description": "B1 - Intermédiaire",
+      "passingScore": 70,
+      "nextLevel": "es_advanced",
+      "questions": [
+        {
+          "id": 1,
+          "question": "¡Vete a freír espárragos! significa:",
+          "options": ["¡Qué descarado eres!", "No has entendido nada", "¡Basta ya! ¡Déjame en paz!", "¡Haz tú la comida!"],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "Dicen que España es uno de los países más _______ del mundo, según la OMS, después de Japón.",
+          "options": ["sonoro", "ruidoso", "sordo", "ecológico"],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "Cuando alguien nace, se casa o se muere, tiene que hacerlo constar en el _________",
+          "options": ["censo", "listado", "registro civil", "folleto"],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "\"Proliferar\" significa:",
+          "options": ["multiplicarse", "extenderse", "ir más allá", "llenar"],
+          "correct": 0
+        },
+        {
+          "id": 5,
+          "question": "A mí me parece lógico que los amigos me _________ para pedirme cosas.",
+          "options": ["llamen", "llaman", "llamaran", "llamarán"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "Está claro que ver mucho la televisión __________ a los niños.",
+          "options": ["perjudique", "perjudicará", "perjudica", "beneficie"],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Aquí está, señores y señoras, ____________",
+          "options": ["Un teléfono móvil muy moderno", "Un teléfono móvil más moderno que el mundo", "El teléfono móvil más inteligente del momento", "El teléfono móvil que es más inteligente"],
+          "correct": 2
+        },
+        {
+          "id": 8,
+          "question": "Es natural que la gente ___________ por el ruido.",
+          "options": ["protestó", "proteste", "protestaría", "protesta"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "A. ¿Le atienden? B. ___________",
+          "options": ["Sí, no quiero nada", "No, no quiero nada", "No. Estoy mirando estas herramientas...", "Sí, me atienden mucho"],
+          "correct": 2
+        },
+        {
+          "id": 10,
+          "question": "En este establecimiento se venden los ________ vinos del mundo.",
+          "options": ["buenos", "caros", "mejores", "especiales"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": "es_advanced",
+      "language": "Espagnol",
+      "level": "Avancé",
+      "description": "C1 - Avancé",
+      "passingScore": 70,
+      "nextLevel": null,
+      "questions": [
+        {
+          "id": 1,
+          "question": "A ¡Qué tozuda es Ángela! Se niega a sacarse la licencia de conducir y le es imprescindible para su trabajo. B.__________________",
+          "options": ["¡Qué lata!", "¡Así es la vida!", "¡Allá ella!", "¿Qué le habrá pasado?"],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "Es una pena que los mejores programas de TV los ________ a las tantas.",
+          "options": ["ponen", "pondrán", "hayan puesto", "pongan"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "¡Ojalá ___________ más prudente, siempre está metiendo la pata!",
+          "options": ["fuera", "sea", "esté", "será"],
+          "correct": 0
+        },
+        {
+          "id": 4,
+          "question": "De acuerdo, saldrás todas las noches, pero siempre que te __________ a tu hora para ir a clase.",
+          "options": ["levantas", "levantes", "levantaras", "hayas levantado"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Pensaron que era mejor que _________ la boda en la intimidad.",
+          "options": ["celebraría", "se celebra", "se celebre", "se celebrara"],
+          "correct": 3
+        },
+        {
+          "id": 6,
+          "question": "A. Me he olvidado de sacar la carne del congelador y ahora no tenemos qué comer. B. __________, hoy que tenemos prisa.",
+          "options": ["¡Es una pena!", "¡Qué raro!", "¡Vaya hombre!", "Comeremos fuera"],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Creo que mi hija ha elegido bien, mi mujer y yo estamos muy contentos con nuestro __________.",
+          "options": ["nuero", "yerno", "suegro", "ahijado"],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "¡Qué ___________ se ha puesto! No parece el mismo.",
+          "options": ["gordo", "delgado", "bajo", "alta"],
+          "correct": 0
+        },
+        {
+          "id": 9,
+          "question": "¡Dios mío! Me parece que no llegamos, ya están anunciando ________ de nuestro tren.",
+          "options": ["el despegue", "la salida", "la llegada", "la despedida"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Si le _________ más publicidad a la feria, seguro que habría asistido más gente.",
+          "options": ["habrían dado", "diera", "hubieran dado", "han dado"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": "pt_beginner",
+      "language": "Portuguais",
+      "level": "Débutant",
+      "description": "A1/A2 - Débutant",
+      "passingScore": 70,
+      "nextLevel": "pt_intermediate",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Odiei o filme. Foi o _____ filme que vi na minha vida.",
+          "options": ["pior", "melhor", "menor", "menos bom"],
+          "correct": 0
+        },
+        {
+          "id": 2,
+          "question": "Escolha a opção correcta : Eu trabalho ___ Paris mas nasci ___ Porto.",
+          "options": ["à ... à", "em ... no", "na ... no", "a ... o"],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "O teu vestido é muito bonito. Estás _____.",
+          "options": ["lindo", "lindíssima", "lindérrima", "lindita"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "A jovem da imagem está ____ de bicicleta.",
+          "options": ["andar", "à andar", "a andar", "com andar"],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "Esta é _____ mãe. Ela chama-se Ana.",
+          "options": ["a minha", "minha", "meu", "me"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "Este ananás é melhor do que aquele.",
+          "options": ["Isto ananás é melhor do que aquilo.", "Este ananás é melhor do que aquele.", "Esta ananás é melhor do que aquela.", "Esta ananás é melhor do que aquilo."],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "O João ganhou a corrida. Ele correu _____ rápido do que o Tiago.",
+          "options": ["tanto", "mais", "menos", "tão"],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "Quando eles _____ à estação, o comboio já tinha partido.",
+          "options": ["chegarem", "chegassem", "chegariam", "chegaram"],
+          "correct": 3
+        },
+        {
+          "id": 9,
+          "question": "Quando formos de férias, vamos ____ avião.",
+          "options": ["para", "por", "de", "ao"],
+          "correct": 2
+        },
+        {
+          "id": 10,
+          "question": "Os exames eram _____.",
+          "options": ["difíceis", "dificiles", "dificils", "dificis"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "pt_intermediate",
+      "language": "Portuguais",
+      "level": "Intermédiaire",
+      "description": "B1 - Intermédiaire",
+      "passingScore": 70,
+      "nextLevel": "pt_advanced",
+      "questions": [
+        {
+          "id": 1,
+          "question": "No ano passado eu _____ uma longa viagem.",
+          "options": ["fazer", "fiz", "faço", "fui"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Na rodoviária eu pego o :",
+          "options": ["avião", "navio", "trem", "ônibus"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "Eu compro pão na _____.",
+          "options": ["sapataria", "loja", "açougue", "padaria"],
+          "correct": 3
+        },
+        {
+          "id": 4,
+          "question": "Charles tem 1,85 e Ana tem 1,68 de altura, então :",
+          "options": ["Charles é mais pequeno do que Ana.", "Ana é mais menor do que Charles.", "Charles é maior do que Ana.", "Charles é mais grande do que Ana."],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "O plural de lençol é :",
+          "options": ["lençols", "lençois", "lenços", "laços"],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "Eles _____ ao teatro no próximo final de semana.",
+          "options": ["foram", "estiveram", "são", "irão"],
+          "correct": 3
+        },
+        {
+          "id": 7,
+          "question": "Eu coloco o _____ no envelope.",
+          "options": ["timbre na", "sola na", "selo no", "carta no"],
+          "correct": 2
+        },
+        {
+          "id": 8,
+          "question": "Caminhar é _____.",
+          "options": ["marchar", "andar à pé", "parar", "nadar"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Eu _____ doente desde a semana passada.",
+          "options": ["sou", "estou", "está", "estarei"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Você está com _____ ?",
+          "options": ["sono", "cansada", "doente", "triste"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "pt_advanced",
+      "language": "Portuguais",
+      "level": "Avancé",
+      "description": "C1 - Avancé",
+      "passingScore": 70,
+      "nextLevel": null,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Eu estou de _____.",
+          "options": ["preguiça", "férias", "fome", "dor de cabeça"],
+          "correct": 0
+        },
+        {
+          "id": 2,
+          "question": "É um defeito :",
+          "options": ["alegre", "simpático", "meigo", "preguiçoso"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "Não é um tecido :",
+          "options": ["seda", "cotonete", "linho", "algodão"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Você viu o meu irmão ?",
+          "options": ["Sim, eu o vi.", "Sim, eu lhe vi.", "Sim, eu vi ele.", "Não, não vi ele."],
+          "correct": 0
+        },
+        {
+          "id": 5,
+          "question": "Eu tenho _____ agenda.",
+          "options": ["umas", "uns", "um", "uma"],
+          "correct": 3
+        },
+        {
+          "id": 6,
+          "question": "A frase correta é :",
+          "options": ["Eu vou tomar uma sopa de peixe.", "Eu vou beber uma sopa de carne.", "Eu vou comer uma sopa de legumes.", "Eu vou mastigar uma sopa de frango."],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Você leva as crianças à escola ?",
+          "options": ["Claro, eu as levo todos os dias.", "Claro, eu levo elas todos os dias.", "Sim, eu lhes levo todos os dias.", "Sim, eu levo-lhes todos os dias."],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "Sandra e eu _____ ao shopping center ontem à tarde.",
+          "options": ["iremos", "vamos", "fomos", "vou"],
+          "correct": 2
+        },
+        {
+          "id": 9,
+          "question": "Qual é o último mês do ano ?",
+          "options": ["dezembro", "janeiro", "julho", "agosto"],
+          "correct": 0
+        },
+        {
+          "id": 10,
+          "question": "Quando ele morava em Lisboa, ele _____ passear ao lado da Sé.",
+          "options": ["gostava", "adorava", "amava", "quer"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "it_beginner",
+      "language": "Italien",
+      "level": "Débutant",
+      "description": "A1/A2 - Débutant",
+      "passingScore": 70,
+      "nextLevel": "it_intermediate",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Io ___ francese.",
+          "options": ["sono", "hai", "è", "siamo"],
+          "correct": 0
+        },
+        {
+          "id": 2,
+          "question": "Tu ___ a Roma?",
+          "options": ["abitare", "abiti", "abita", "abitano"],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "Noi ___ italiano ogni giorno.",
+          "options": ["studia", "studiamo", "studi", "studiate"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Loro ___ al cinema stasera.",
+          "options": ["va", "andate", "vanno", "andare"],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "Maria ___ una macchina nuova.",
+          "options": ["ho", "hanno", "hai", "ha"],
+          "correct": 3
+        },
+        {
+          "id": 6,
+          "question": "Ieri io ___ molto stanco.",
+          "options": ["ero", "sono", "eri", "sarò"],
+          "correct": 0
+        },
+        {
+          "id": 7,
+          "question": "Noi ___ mangiato al ristorante.",
+          "options": ["abbiamo", "avete", "hanno", "hai"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "Domani ___ al mare.",
+          "options": ["andiamo", "andremo", "andava", "andati"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Non ___ il caffè.",
+          "options": ["bevo", "beviamo", "bevete", "bevono"],
+          "correct": 0
+        },
+        {
+          "id": 10,
+          "question": "___ libro è interessante.",
+          "options": ["Questo", "Questa", "Questi", "Queste"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "it_intermediate",
+      "language": "Italien",
+      "level": "Intermédiaire",
+      "description": "B1 - Intermédiaire",
+      "passingScore": 70,
+      "nextLevel": "it_advanced",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Se avessi più tempo, ___ di più.",
+          "options": ["viaggio", "viaggerei", "viaggerò", "viaggiavo"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Quando sono arrivato, loro ___ già finito di mangiare.",
+          "options": ["hanno", "avevano", "avrebbero", "ebbero"],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "Penso che Marco ___ ragione.",
+          "options": ["ha", "abbia", "aveva", "avrà"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Non usciremo finché non ___ di piovere.",
+          "options": ["smette", "smetterà", "smetta", "smesso"],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "Se ieri tu ___ prima, avresti visto Anna.",
+          "options": ["arrivavi", "arriverai", "fossi arrivato", "eri arrivato"],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "Da quanto tempo ___ italiano?",
+          "options": ["studi", "hai studiato", "studiavi", "studierai"],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "Mi hanno detto che Luca ___ trasferirsi a Torino.",
+          "options": ["vuole", "volesse", "vorrebbe", "abbia voluto"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "Non credo che loro ___ il problema.",
+          "options": ["capiscono", "capiscano", "capivano", "capirono"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Appena ___ il lavoro, ti chiamerò.",
+          "options": ["finisco", "finirò", "finivo", "finito"],
+          "correct": 0
+        },
+        {
+          "id": 10,
+          "question": "Siamo andati in un ristorante ___ fanno ottima pasta fresca.",
+          "options": ["che", "dove", "quando", "cui"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "it_advanced",
+      "language": "Italien",
+      "level": "Avancé",
+      "description": "C1 - Avancé",
+      "passingScore": 70,
+      "nextLevel": null,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Se avessi saputo della riunione, ci __ volentieri.",
+          "options": ["andavo", "sarei andato", "andrei", "fossi andato"],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Nonostante __ molto stanco, ha continuato a lavorare.",
+          "options": ["era", "fosse", "sia", "essendo"],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "Credevo che loro __ già informati.",
+          "options": ["siano", "fossero", "erano", "saranno"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "È il libro più interessante che io __ quest'anno.",
+          "options": ["leggevo", "abbia letto", "ho letto", "lessi"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Qualunque cosa lui __, non cambierò idea.",
+          "options": ["dica", "dice", "dirà", "dicesse"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "Avrei preferito che tu me lo __ prima.",
+          "options": ["dici", "dicevi", "avessi detto", "hai detto"],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Pur __ tutte le difficoltà, non si è mai lamentato.",
+          "options": ["affrontava", "affrontando", "aver affrontato", "affrontato"],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "Non c'è nessuno che __ risolvere il problema meglio di lei.",
+          "options": ["può", "possa", "potrà", "potrebbe"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Se me ne __ conto prima, avrei agito diversamente.",
+          "options": ["rendevo", "fossi reso", "sarei reso", "rendevo conto"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Benché __ in ritardo, nessuno ha protestato.",
+          "options": ["siamo arrivati", "arrivassimo", "fossimo arrivati", "arriveremo"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": "fr_beginner",
+      "language": "Français",
+      "level": "Débutant",
+      "description": "A1/A2 - Débutant",
+      "passingScore": 70,
+      "nextLevel": "fr_intermediate",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Je __ français.",
+          "options": ["parle", "parles", "parler", "parlé"],
+          "correct": 0
+        },
+        {
+          "id": 2,
+          "question": "Elle __ à Paris.",
+          "options": ["habite", "habitent", "habites", "habitant"],
+          "correct": 0
+        },
+        {
+          "id": 3,
+          "question": "Nous __ étudiants.",
+          "options": ["est", "sommes", "sont", "suis"],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Tu __ du café ?",
+          "options": ["veut", "veux", "voulez", "voulant"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Ils __ au travail.",
+          "options": ["va", "vont", "allez", "vais"],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "Je __ un livre.",
+          "options": ["lis", "lit", "lire", "lu"],
+          "correct": 0
+        },
+        {
+          "id": 7,
+          "question": "Elle a __ voiture.",
+          "options": ["un", "une", "des", "du"],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "Nous __ en France.",
+          "options": ["habitons", "habite", "habitez", "habitent"],
+          "correct": 0
+        },
+        {
+          "id": 9,
+          "question": "Il __ 25 ans.",
+          "options": ["es", "ai", "a", "sont"],
+          "correct": 2
+        },
+        {
+          "id": 10,
+          "question": "Vous __ bien ?",
+          "options": ["allez", "va", "vont", "allais"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "fr_intermediate",
+      "language": "Français",
+      "level": "Intermédiaire",
+      "description": "B1 - Intermédiaire",
+      "passingScore": 70,
+      "nextLevel": "fr_advanced",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Si j'avais plus de temps, je __ un cours de français.",
+          "options": ["suivrai", "suivais", "suivrais", "ai suivi"],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "Il faut que tu __ plus attentivement.",
+          "options": ["écoutes", "écouter", "écoutais", "écouteras"],
+          "correct": 0
+        },
+        {
+          "id": 3,
+          "question": "Nous parlons d'un projet __ tout le monde est d'accord.",
+          "options": ["que", "dont", "avec lequel", "sur lequel"],
+          "correct": 3
+        },
+        {
+          "id": 4,
+          "question": "Elle est la seule personne qui __ la solution.",
+          "options": ["connaît", "connaisse", "connaîtra", "connaissait"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Je me suis habitué __ travailler tôt le matin.",
+          "options": ["à", "de", "pour", "en"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "Bien que je __ fatigué, je continue.",
+          "options": ["suis", "sois", "étais", "serai"],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "C'est le film le plus intéressant que j'__ vu cette année.",
+          "options": ["ai", "avais", "aie", "aurai"],
+          "correct": 2
+        },
+        {
+          "id": 8,
+          "question": "Ils ont réussi __ malgré les difficultés.",
+          "options": ["de partir", "à partir", "partir", "en partir"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Je ne pense pas qu'il __ raison.",
+          "options": ["a", "ait", "aura", "avait"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Plus je travaille, __ je me sens confiant.",
+          "options": ["plus", "moins", "autant", "aussi"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "fr_advanced",
+      "language": "Français",
+      "level": "Avancé",
+      "description": "C1 - Avancé",
+      "passingScore": 70,
+      "nextLevel": null,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Bien qu'il __ toutes les précautions nécessaires, l'accident n'a pas pu être évité.",
+          "options": ["prenne", "prenait", "ait pris", "prendra"],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "C'est le seul candidat qui __ réellement le profil recherché.",
+          "options": ["correspond", "corresponde", "correspondra", "correspondait"],
+          "correct": 0
+        },
+        {
+          "id": 3,
+          "question": "Si l'on __ mieux informés, nous aurions pris une autre décision.",
+          "options": ["sommes", "étions", "avions été", "serions"],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "Il ne suffit pas que vous __ présents pour que la réunion soit validée.",
+          "options": ["êtes", "soyez", "seriez", "étiez"],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Quoi qu'il __, je ne changerai pas d'avis.",
+          "options": ["fasse", "fait", "fera", "faisait"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "C'est la première fois que je __ une telle situation.",
+          "options": ["vis", "ai vécu", "vive", "vivrai"],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "Non seulement il est compétent, __ il est extrêmement rigoureux.",
+          "options": ["mais", "aussi", "cependant", "donc"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "Il aurait fallu que vous __ davantage de temps à cette analyse.",
+          "options": ["consacrez", "consacriez", "consacriez", "avez consacré"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "C'est un sujet sensible, auquel il convient de __ avec prudence.",
+          "options": ["traiter", "être traité", "le traiter", "être traité"],
+          "correct": 0
+        },
+        {
+          "id": 10,
+          "question": "Plus les règles sont complexes, __ elles sont difficiles à appliquer.",
+          "options": ["plus", "moins", "autant", "d'autant"],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}
